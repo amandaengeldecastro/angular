@@ -1,0 +1,26 @@
+<div class="container">
+  <h2>Lançamentos de Filmes</h2>
+  <p class="subtitulo">Filmes lançados no último ano</p>
+
+  @if (carregando()) {
+    <mat-spinner />
+  } @else {
+    <div class="grid">
+      @for (filme of filmes(); track filme.id) {
+        <mat-card>
+          <mat-card-header>
+            <mat-card-title>{{ filme.title }}</mat-card-title>
+            <mat-card-subtitle>{{ filme.year }} • {{ filme.director }}</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ filme.plot }}</p>
+            <p><strong>Gêneros:</strong> {{ filme.genres.join(', ') }}</p>
+            <p><strong>Nota:</strong> {{ filme.rating }}</p>
+          </mat-card-content>
+        </mat-card>
+      } @empty {
+        <p>Nenhum lançamento encontrado.</p>
+      }
+    </div>
+  }
+</div>

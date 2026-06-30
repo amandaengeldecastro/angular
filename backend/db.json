@@ -1,0 +1,96 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "The Matrix",
+      "year": 1999,
+      "runtime": 136,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "director": "Lana Wachowski, Lilly Wachowski",
+      "actors": [
+        "Keanu Reeves",
+        "Laurence Fishburne",
+        "Carrie-Anne Moss"
+      ],
+      "plot": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+      "rating": 8.7
+    },
+    {
+      "id": 2,
+      "title": "Inception",
+      "year": 2010,
+      "runtime": 148,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "director": "Christopher Nolan",
+      "actors": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page"
+      ],
+      "plot": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+      "rating": 8.8
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+      "year": 2014,
+      "runtime": 169,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "director": "Christopher Nolan",
+      "actors": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain"
+      ],
+      "plot": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "rating": 8.7
+    },
+    {
+      "title": "Le fabuleux destin d'Amélie Poulain",
+      "year": 2002,
+      "runtime": 122,
+      "genres": [
+        "Comédia"
+      ],
+      "director": "Jean-Pierre Jeunet",
+      "actors": [
+        "Audrey Tautou"
+      ],
+      "plot": "Amélie é uma jovem do interior que se muda para Paris e logo começa a trabalhar em um café. Num belo dia, ela encontra uma caixinha dentro de seu apartamento e decide procurar o dono. A partir daí, sua perspectiva de vida muda radicalmente.",
+      "rating": 8.2,
+      "id": 4
+    }
+  ],
+  "series": [
+    {
+      "title": "The Handmaid's Tale",
+      "year": 2017,
+      "seasons": 6,
+      "rating": 8.4,
+      "creator": "Bruce Miller",
+      "plot": "Set in a dystopian future, a woman is forced to live as a concubine under a fundamentalist theocratic dictatorship.",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "actors": [
+        "Elisabeth Moss",
+        "Yvonne Strahovski",
+        "Joseph Fiennes"
+      ],
+      "id": 1
+    }
+  ]
+}

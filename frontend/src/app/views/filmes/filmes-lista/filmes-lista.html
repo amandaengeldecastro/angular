@@ -1,0 +1,40 @@
+<div class="container">
+  <div class="topo">
+    <h2>Todos os Filmes</h2>
+    <button mat-fab extended color="primary" (click)="novo()">
+      <mat-icon>add</mat-icon>
+      Novo Filme
+    </button>
+  </div>
+
+  @if (carregando()) {
+    <mat-spinner />
+  } @else {
+    <div class="grid">
+      @for (filme of filmes(); track filme.id) {
+        <mat-card>
+          <mat-card-header>
+            <mat-card-title>{{ filme.title }}</mat-card-title>
+            <mat-card-subtitle>{{ filme.year }} • {{ filme.director }}</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ filme.plot }}</p>
+            <p><strong>Gêneros:</strong> {{ filme.genres.join(', ') }}</p>
+            <p><strong>Elenco:</strong> {{ filme.actors.join(', ') }}</p>
+            <p><strong>Duração:</strong> {{ filme.runtime }} min &nbsp; <strong>Nota:</strong> {{ filme.rating }}</p>
+          </mat-card-content>
+          <mat-card-actions align="end">
+            <button mat-icon-button color="primary" (click)="editar(filme.id!)">
+              <mat-icon>edit</mat-icon>
+            </button>
+            <button mat-icon-button color="warn" (click)="deletar(filme.id!)">
+              <mat-icon>delete</mat-icon>
+            </button>
+          </mat-card-actions>
+        </mat-card>
+      } @empty {
+        <p>Nenhum filme encontrado.</p>
+      }
+    </div>
+  }
+</div>

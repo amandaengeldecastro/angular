@@ -1,0 +1,23 @@
+:host {
+  display: flex;
+  flex: 1;
+}
+
+.sidenav-container {
+  flex: 1;
+}
+
+.sidenav {
+  width: 220px;
+  padding-top: 0.5rem;
+}
+
+.active-link {
+  background-color: rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+}
+
+.sidenav-content {
+  padding: 15px;
+  background-color: #792d2d;
+}

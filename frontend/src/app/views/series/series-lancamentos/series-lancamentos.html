@@ -1,0 +1,26 @@
+<div class="container">
+  <h2>Lançamentos de Séries</h2>
+  <p class="subtitulo">Séries lançadas no último ano</p>
+
+  @if (carregando()) {
+    <mat-spinner />
+  } @else {
+    <div class="grid">
+      @for (serie of series(); track serie.id) {
+        <mat-card>
+          <mat-card-header>
+            <mat-card-title>{{ serie.title }}</mat-card-title>
+            <mat-card-subtitle>{{ serie.year }} • {{ serie.creator }}</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ serie.plot }}</p>
+            <p><strong>Gêneros:</strong> {{ serie.genres.join(', ') }}</p>
+            <p><strong>Temporadas:</strong> {{ serie.seasons }} &nbsp; <strong>Nota:</strong> {{ serie.rating }}</p>
+          </mat-card-content>
+        </mat-card>
+      } @empty {
+        <p>Nenhum lançamento encontrado.</p>
+      }
+    </div>
+  }
+</div>

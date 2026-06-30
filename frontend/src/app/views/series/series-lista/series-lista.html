@@ -1,0 +1,40 @@
+<div class="container">
+  <div class="topo">
+    <h2>Todas as Séries</h2>
+    <button mat-fab extended color="primary" (click)="nova()">
+      <mat-icon>add</mat-icon>
+      Nova Série
+    </button>
+  </div>
+
+  @if (carregando()) {
+    <mat-spinner />
+  } @else {
+    <div class="grid">
+      @for (serie of series(); track serie.id) {
+        <mat-card>
+          <mat-card-header>
+            <mat-card-title>{{ serie.title }}</mat-card-title>
+            <mat-card-subtitle>{{ serie.year }} • {{ serie.creator }}</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ serie.plot }}</p>
+            <p><strong>Gêneros:</strong> {{ serie.genres.join(', ') }}</p>
+            <p><strong>Elenco:</strong> {{ serie.actors.join(', ') }}</p>
+            <p><strong>Temporadas:</strong> {{ serie.seasons }} &nbsp; <strong>Nota:</strong> {{ serie.rating }}</p>
+          </mat-card-content>
+          <mat-card-actions align="end">
+            <button mat-icon-button color="primary" (click)="editar(serie.id!)">
+              <mat-icon>edit</mat-icon>
+            </button>
+            <button mat-icon-button color="warn" (click)="deletar(serie.id!)">
+              <mat-icon>delete</mat-icon>
+            </button>
+          </mat-card-actions>
+        </mat-card>
+      } @empty {
+        <p>Nenhuma série encontrada.</p>
+      }
+    </div>
+  }
+</div>

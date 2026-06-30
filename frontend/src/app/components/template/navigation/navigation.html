@@ -1,0 +1,31 @@
+<mat-sidenav-container class="sidenav-container">
+  <mat-sidenav mode="side" opened class="sidenav">
+    <mat-nav-list>
+      <h3 matSubheader>Filmes</h3>
+      <a mat-list-item routerLink="/filmes" routerLinkActive="active-link">
+        <mat-icon matListItemIcon>movie</mat-icon>
+        <span matListItemTitle>Todos os Filmes</span>
+      </a>
+      <a mat-list-item routerLink="/filmes/lancamentos" routerLinkActive="active-link">
+        <mat-icon matListItemIcon>fiber_new</mat-icon>
+        <span matListItemTitle>Lançamentos</span>
+      </a>
+
+      <mat-divider />
+
+      <h3 matSubheader>Séries</h3>
+      <a mat-list-item routerLink="/series" routerLinkActive="active-link">
+        <mat-icon matListItemIcon>tv</mat-icon>
+        <span matListItemTitle>Todas as Séries</span>
+      </a>
+      <a mat-list-item routerLink="/series/lancamentos" routerLinkActive="active-link">
+        <mat-icon matListItemIcon>fiber_new</mat-icon>
+        <span matListItemTitle>Lançamentos</span>
+      </a>
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <router-outlet />
+  </mat-sidenav-content>
+</mat-sidenav-container>
